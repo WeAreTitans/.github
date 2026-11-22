@@ -63,6 +63,20 @@ Screens captured from the running app: the first time Atlas wakes up in the Twil
 
 <p align="center"><a href="https://titanatlas.world/"><b>Meet TITAN.ATLAS → titanatlas.world</b></a></p>
 
+### Engineering pulse · 22 November 2026 · TITAN.HITS, a memory that keeps up
+
+- **TITAN.HITS** (HYMN Information Token System) is the Titan family's own memory engine, written in our own language, HYMN, with a native host. It went through three native generations this week.
+- **Owner-signed forgetting.** Copies and backups have to catch up with the owner's decision before they can serve anything. **Rollback detection:** restoring an old copy is refused when its anchor is kept separately. **Crash recovery** at every save point.
+- **Append-only storage and a long-lived server.** Durable saves take about **11–12 ms** and warm reads of a full 2,382-token story **0.24–0.41 ms**, from 10 to 5,000 records.
+- **One capacity wall found and removed.** The earlier build stopped safely at 1,006 records, refusing the next save and losing nothing. The new one verified **5,015 records after a restart**. Builds are byte-reproducible.
+
+<p align="center"><img src="hits/hits-saves.svg" alt="Median durable save time: server saves stay at about 11–12 ms from 200 to 5,000 records, while fresh-process saves still grow" width="100%"></p>
+<p align="center"><img src="hits/hits-capacity.svg" alt="Largest store verified after restart: the earlier build stopped at 1,006 records, the new one verified 5,015" width="100%"></p>
+
+- **Next:** faster cold starts with signed checkpoints, scale proofs at 10k, 100k and 1M records, and predictive morning warm-up.
+
+**Release limits stay explicit.** These are builder measurements on synthetic data, with 47 builder checks on the newest build. Earlier generations passed independent courts; the newest is in independent review now. Cold start is slower than the previous build for now (about 140 ms against 105 ms at 1,000 records). TITAN.HITS is research and not yet in any Atlas release. These are public engineering notices, not a release of internal source or private build records.
+
 ### Engineering pulse · 13 November 2026 · sixty questions, in her own chat
 
 - **A 60-question exam ran inside Atlas's real conversation** on the 0.1.87 development build: **51 answered correctly**. Every answer taken straight from her records, with no model call, was right — 15 of 15 — and all four deliberately tricky questions (reversed order, an added "not") came back right. The same exam on the test bench scored 52, and the small model on its own scored 20.
