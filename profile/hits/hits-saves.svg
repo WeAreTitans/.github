@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="100%" role="img" aria-label="Durable save time by store size" style="background:#1a1a19;font-family:Inter,Segoe UI,Helvetica,Arial,sans-serif">
+<text x="90" y="36" fill="#f0efec" font-size="24" font-weight="700">Saves through the server stay flat as memory grows</text>
+<text x="90" y="58" fill="#c3c2b7" font-size="15">Median durable save time (ms). Lower is better. Fresh process = start, verify the whole store, save, exit.</text>
+<line x1="90" y1="480.0" x2="970" y2="480.0" stroke="#2c2c2a" stroke-width="1"/>
+<text x="78" y="485.0" fill="#8f8e86" font-size="13" text-anchor="end">0</text>
+<line x1="90" y1="422.85714285714283" x2="970" y2="422.85714285714283" stroke="#2c2c2a" stroke-width="1"/>
+<text x="78" y="427.85714285714283" fill="#8f8e86" font-size="13" text-anchor="end">100</text>
+<line x1="90" y1="365.7142857142857" x2="970" y2="365.7142857142857" stroke="#2c2c2a" stroke-width="1"/>
+<text x="78" y="370.7142857142857" fill="#8f8e86" font-size="13" text-anchor="end">200</text>
+<line x1="90" y1="308.57142857142856" x2="970" y2="308.57142857142856" stroke="#2c2c2a" stroke-width="1"/>
+<text x="78" y="313.57142857142856" fill="#8f8e86" font-size="13" text-anchor="end">300</text>
+<line x1="90" y1="251.42857142857142" x2="970" y2="251.42857142857142" stroke="#2c2c2a" stroke-width="1"/>
+<text x="78" y="256.42857142857144" fill="#8f8e86" font-size="13" text-anchor="end">400</text>
+<line x1="90" y1="194.28571428571428" x2="970" y2="194.28571428571428" stroke="#2c2c2a" stroke-width="1"/>
+<text x="78" y="199.28571428571428" fill="#8f8e86" font-size="13" text-anchor="end">500</text>
+<line x1="90" y1="137.14285714285717" x2="970" y2="137.14285714285717" stroke="#2c2c2a" stroke-width="1"/>
+<text x="78" y="142.14285714285717" fill="#8f8e86" font-size="13" text-anchor="end">600</text>
+<line x1="90" y1="80.0" x2="970" y2="80.0" stroke="#2c2c2a" stroke-width="1"/>
+<text x="78" y="85.0" fill="#8f8e86" font-size="13" text-anchor="end">700</text>
+<text x="236.66666666666666" y="506" fill="#c3c2b7" font-size="14" text-anchor="middle">200 records</text>
+<g><title>R3 · fresh process — 200 records: 87.6 ms</title><path d="M149.66666666666666,480.0 V432.9428571428571 Q149.66666666666666,429.9428571428571 152.66666666666666,429.9428571428571 H202.66666666666666 Q205.66666666666666,429.9428571428571 205.66666666666666,432.9428571428571 V480.0 Z" fill="#d95926"/></g>
+<text x="177.66666666666666" y="421.9428571428571" fill="#f0efec" font-size="13" text-anchor="middle">87.6</text>
+<g><title>R3.1 · fresh process — 200 records: 50.0 ms</title><path d="M207.66666666666666,480.0 V454.42857142857144 Q207.66666666666666,451.42857142857144 210.66666666666666,451.42857142857144 H260.66666666666663 Q263.66666666666663,451.42857142857144 263.66666666666663,454.42857142857144 V480.0 Z" fill="#199e70"/></g>
+<text x="235.66666666666666" y="443.42857142857144" fill="#f0efec" font-size="13" text-anchor="middle">50</text>
+<g><title>R3.1 · HITS.Server — 200 records: 12.1 ms</title><path d="M265.66666666666663,480.0 V476.0857142857143 Q265.66666666666663,473.0857142857143 268.66666666666663,473.0857142857143 H318.66666666666663 Q321.66666666666663,473.0857142857143 321.66666666666663,476.0857142857143 V480.0 Z" fill="#3987e5"/></g>
+<text x="293.66666666666663" y="465.0857142857143" fill="#f0efec" font-size="13" text-anchor="middle">12.1</text>
+<text x="530.0" y="506" fill="#c3c2b7" font-size="14" text-anchor="middle">1,000 records</text>
+<g><title>R3 · fresh process — 1,000 records: 318.2 ms</title><path d="M443.0,480.0 V301.1714285714286 Q443.0,298.1714285714286 446.0,298.1714285714286 H496.0 Q499.0,298.1714285714286 499.0,301.1714285714286 V480.0 Z" fill="#d95926"/></g>
+<text x="471.0" y="290.1714285714286" fill="#f0efec" font-size="13" text-anchor="middle">318</text>
+<g><title>R3.1 · fresh process — 1,000 records: 152.3 ms</title><path d="M501.0,480.0 V395.97142857142853 Q501.0,392.97142857142853 504.0,392.97142857142853 H554.0 Q557.0,392.97142857142853 557.0,395.97142857142853 V480.0 Z" fill="#199e70"/></g>
+<text x="529.0" y="384.97142857142853" fill="#f0efec" font-size="13" text-anchor="middle">152</text>
+<g><title>R3.1 · HITS.Server — 1,000 records: 10.9 ms</title><path d="M559.0,480.0 V476.77142857142854 Q559.0,473.77142857142854 562.0,473.77142857142854 H612.0 Q615.0,473.77142857142854 615.0,476.77142857142854 V480.0 Z" fill="#3987e5"/></g>
+<text x="587.0" y="465.77142857142854" fill="#f0efec" font-size="13" text-anchor="middle">10.9</text>
+<text x="823.3333333333333" y="506" fill="#c3c2b7" font-size="14" text-anchor="middle">5,000 records</text>
+<text x="764.3333333333333" y="452" fill="#8f8e86" font-size="12" text-anchor="middle">R3</text>
+<text x="764.3333333333333" y="468" fill="#8f8e86" font-size="12" text-anchor="middle">stopped</text>
+<g><title>R3.1 · fresh process — 5,000 records: 646.6 ms</title><path d="M794.3333333333333,480.0 V113.51428571428573 Q794.3333333333333,110.51428571428573 797.3333333333333,110.51428571428573 H847.3333333333333 Q850.3333333333333,110.51428571428573 850.3333333333333,113.51428571428573 V480.0 Z" fill="#199e70"/></g>
+<text x="822.3333333333333" y="102.51428571428573" fill="#f0efec" font-size="13" text-anchor="middle">647</text>
+<g><title>R3.1 · HITS.Server — 5,000 records: 11.9 ms</title><path d="M852.3333333333333,480.0 V476.2 Q852.3333333333333,473.2 855.3333333333333,473.2 H905.3333333333333 Q908.3333333333333,473.2 908.3333333333333,476.2 V480.0 Z" fill="#3987e5"/></g>
+<text x="880.3333333333333" y="465.2" fill="#f0efec" font-size="13" text-anchor="middle">11.9</text>
+<rect x="994" y="90" width="14" height="14" rx="2" fill="#d95926"/>
+<text x="1016" y="102" fill="#f0efec" font-size="14">R3 · fresh process</text>
+<rect x="994" y="116" width="14" height="14" rx="2" fill="#199e70"/>
+<text x="1016" y="128" fill="#f0efec" font-size="14">R3.1 · fresh process</text>
+<rect x="994" y="142" width="14" height="14" rx="2" fill="#3987e5"/>
+<text x="1016" y="154" fill="#f0efec" font-size="14">R3.1 · HITS.Server</text>
+<text x="994" y="200" fill="#8f8e86" font-size="12">R3 refused record 1,007</text>
+<text x="994" y="216" fill="#8f8e86" font-size="12">(failed closed, nothing lost)</text>
+<text x="994" y="248" fill="#8f8e86" font-size="12">Fresh-process saves still grow:</text>
+<text x="994" y="264" fill="#8f8e86" font-size="12">each one re-verifies the store.</text>
+</svg>

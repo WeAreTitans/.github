@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" role="img" aria-label="Store capacity: R3 vs R3.1" style="background:#1a1a19;font-family:Inter,Segoe UI,Helvetica,Arial,sans-serif">
+<text x="90" y="36" fill="#f0efec" font-size="24" font-weight="700">Through the capacity wall</text>
+<text x="90" y="58" fill="#c3c2b7" font-size="15">Largest store verified end-to-end after restart (records)</text>
+<line x1="230.0" y1="74" x2="230.0" y2="230" stroke="#2c2c2a" stroke-width="1"/>
+<text x="230.0" y="252" fill="#8f8e86" font-size="13" text-anchor="middle">0</text>
+<line x1="359.0909090909091" y1="74" x2="359.0909090909091" y2="230" stroke="#2c2c2a" stroke-width="1"/>
+<text x="359.0909090909091" y="252" fill="#8f8e86" font-size="13" text-anchor="middle">1,000</text>
+<line x1="488.1818181818182" y1="74" x2="488.1818181818182" y2="230" stroke="#2c2c2a" stroke-width="1"/>
+<text x="488.1818181818182" y="252" fill="#8f8e86" font-size="13" text-anchor="middle">2,000</text>
+<line x1="617.2727272727273" y1="74" x2="617.2727272727273" y2="230" stroke="#2c2c2a" stroke-width="1"/>
+<text x="617.2727272727273" y="252" fill="#8f8e86" font-size="13" text-anchor="middle">3,000</text>
+<line x1="746.3636363636364" y1="74" x2="746.3636363636364" y2="230" stroke="#2c2c2a" stroke-width="1"/>
+<text x="746.3636363636364" y="252" fill="#8f8e86" font-size="13" text-anchor="middle">4,000</text>
+<line x1="875.4545454545454" y1="74" x2="875.4545454545454" y2="230" stroke="#2c2c2a" stroke-width="1"/>
+<text x="875.4545454545454" y="252" fill="#8f8e86" font-size="13" text-anchor="middle">5,000</text>
+<text x="214" y="120" fill="#f0efec" font-size="16" text-anchor="end">R3</text>
+<g><title>R3: 1,006 · stopped at record 1,007</title><path d="M230,94 H355.86545454545455 Q359.86545454545455,94 359.86545454545455,98 V130 Q359.86545454545455,134 355.86545454545455,134 H230 Z" fill="#d95926"/></g>
+<text x="371.86545454545455" y="120" fill="#f0efec" font-size="14">1,006 · stopped at record 1,007</text>
+<text x="214" y="190" fill="#f0efec" font-size="16" text-anchor="end">R3.1</text>
+<g><title>R3.1: 5,015 verified · still growing</title><path d="M230,164 H873.3909090909091 Q877.3909090909091,164 877.3909090909091,168 V200 Q877.3909090909091,204 873.3909090909091,204 H230 Z" fill="#3987e5"/></g>
+<text x="889.3909090909091" y="190" fill="#f0efec" font-size="14">5,015 verified · still growing</text>
+</svg>
