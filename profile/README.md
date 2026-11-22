@@ -75,7 +75,7 @@ Screens captured from the running app: the first time Atlas wakes up in the Twil
 
 - **Next:** faster cold starts with signed checkpoints, scale proofs at 10k, 100k and 1M records, and predictive morning warm-up.
 
-**Release limits stay explicit.** These are measurements on synthetic data. The newest build passed its first independent review on Linux (200 of 200 cases, scoped); a second independent review is pending, and the Mac build has not been judged. Earlier generations passed independent courts too. Cold start is slower than the previous build for now (about 140 ms against 105 ms at 1,000 records). TITAN.HITS is research and not yet in any Atlas release. These are public engineering notices, not a release of internal source or private build records.
+**Review status.** The exact R3.1 Linux build earned a scoped independent **PASS (200/200)**. A second independent verdict is pending. The native Apple Silicon build passed platform checks, with independent macOS judgment still pending. These results come from local synthetic tests. At 1,000 records, median cold reads took about 139 ms versus 104 ms in alternating runs. TITAN.HITS remains a research prototype. Atlas Linux and macOS release qualification remains on hold.
 
 ### Engineering pulse · 13 November 2026 · sixty questions, in her own chat
 
