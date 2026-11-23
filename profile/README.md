@@ -66,9 +66,9 @@ Screens captured from the running app: the first time Atlas wakes up in the Twil
 ### Engineering pulse · 22 November 2026 · TITAN.HITS, a memory that keeps up
 
 - **TITAN.HITS** (HYMN Information Token System) is the Titan family's own memory engine, written in our own language, HYMN, with a native host. It went through three native generations this week.
-- **Owner-signed forgetting.** Copies and backups have to catch up with the owner's decision before they can serve anything. **Rollback detection:** restoring an old copy is refused when its anchor is kept separately. **Crash recovery** at every save point.
-- **Append-only storage and a long-lived server.** Durable saves take about **11–12 ms** and warm reads of a full 2,382-token story **0.24–0.41 ms**, from 10 to 5,000 records.
-- **One capacity wall found and removed.** The earlier build stopped safely at 1,006 records, refusing the next save and losing nothing. The new one verified **5,015 records after a restart**. Builds are byte-reproducible.
+- **Owner-signed forgetting.** Copies and backups have to catch up with the owner's decision before they can serve anything. **Rollback detection:** restoring an old primary copy is refused, provided its anchor is kept separately. **Crash recovery** at every save point.
+- **Append-only storage and a long-lived server.** On our test machine, durable saves take about **11–12 ms** (slower disks take longer) and warm reads of a full 2,382-token story **0.24–0.41 ms**, from 10 to 5,000 records.
+- **One capacity wall found and removed.** The earlier build stopped safely at 1,006 records, refusing the next save and losing nothing. The new one verified **5,015 records after a restart**. The Linux build matched byte for byte in one independent rebuild; the macOS build has not yet been reproduced.
 
 <p align="center"><img src="hits/hits-saves.svg" alt="Median durable save time: server saves stay at about 11–12 ms from 200 to 5,000 records, while fresh-process saves still grow" width="100%"></p>
 <p align="center"><img src="hits/hits-capacity.svg" alt="Largest store verified after restart: the earlier build stopped at 1,006 records, the new one verified 5,015" width="100%"></p>
