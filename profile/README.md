@@ -63,6 +63,14 @@ Screens captured from the running app: the first time Atlas wakes up in the Twil
 
 <p align="center"><a href="https://titanatlas.world/"><b>Meet TITAN.ATLAS → titanatlas.world</b></a></p>
 
+### Engineering pulse · 28 November 2026 · Restart and recovery
+
+- **TITAN.ATLAS restart continuity.** A fresh run against the native QUARKS adapter recovered and byte-checked all 383 synthetic values after restart in both test orders, using 128-operation batches. The mixed-operation test remains incomplete because the adapter did not expose delete.
+- **NorthStar delivery research.** All 35 offline reference cases passed, covering restart, interrupted delivery, duplicate requests, and reply correlation. Live participant and integrated endurance qualification remain pending.
+- **Storage research.** Independent reproduction of the experimental storage result and full-size durable-write qualification are pending. There is no new product release in this update.
+
+[Read the November 28 Engineering Pulse](https://titandigitalengineering.com/notes/engineering-pulse-2026-11-28.html)
+
 ### Engineering pulse · 22 November 2026 · TITAN.HITS, a memory that keeps up
 
 - **TITAN.HITS** (HYMN Information Token System) is the Titan family's own memory engine, written in our own language, HYMN, with a native host. It went through three native generations this week.
