@@ -67,7 +67,7 @@ Screens captured from the running app: the first time Atlas wakes up in the Twil
 
 - **TITAN.ATLAS restart continuity.** A fresh run against the native QUARKS adapter recovered and byte-checked all 383 synthetic values after restart in both test orders, using 128-operation batches. The mixed-operation test remains incomplete because the adapter did not expose delete.
 - **NorthStar delivery research.** All 35 offline reference cases passed, covering restart, interrupted delivery, duplicate requests, and reply correlation. Live participant and integrated endurance qualification remain pending.
-- **Storage research.** Independent reproduction of the experimental storage result and full-size durable-write qualification are pending. There is no new product release in this update.
+- **Storage research.** An independent native readback reproduced **97.5% less allocated storage** for 250,000 synthetic records (39.66 GB to 0.99 GB). Both layouts matched the expected digest. Verified reopening took 193.58 seconds with full snapshots and 94.78 seconds with sparse carry in the fresh paired run. Full-size durable-write qualification is pending.
 
 [Read the November 28 Engineering Pulse](https://titandigitalengineering.com/notes/engineering-pulse-2026-11-28.html)
 
