@@ -36,6 +36,10 @@ TITAN.ATLAS is in public beta and under active development. Where every promise 
 
 TITAN.ATLAS runs on Titan's own engineering for speed, continuity, memory, protection and model choice. You meet one companion, and everything underneath works behind her, so you never have to manage it. One rule runs through all of it: **if it wasn't in the chat, it doesn't happen.** What each part does for you, and where it stands today, is on the **[Tech page](https://titanatlas.world/tech/)**.
 
+## PERFORMANCE
+
+**What it does. How it compares. What it saves.** The [TITAN Performance guide](PERFORMANCE.md) explains how we compare equivalent work and translate it into time and cost. Research results do not change what ships in Atlas Free.
+
 ## Showcase
 
 Screens captured from the running app: the first time Atlas wakes up in the Twilight edition, and two of its windows.
