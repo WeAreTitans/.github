@@ -10,6 +10,48 @@
 <p align="center"><sub>All three 0.1.6 betas include Gmail read and send; Google's verification is pending, so sign-in is open to listed test users. Atlas Lite for Windows and Mac is a no-charge beta (paid activation is not available yet). The Windows installers are not yet signed. Independent release acceptance remains open.</sub></p>
 <p align="center"><sub>Atlas Free is available at no charge. TITAN.ATLAS is a commercial product family with paid editions in development; this beta does not imply that paid activation or other editions are released.</sub></p>
 
+<h2 align="center">THE HOUSE OF TITANS</h2>
+<p align="center"><b>One family. One companion. Everything she stands on.</b><br>Personal AI, an operating system, a browser, a web server, a language, hosting, forums, a newsroom, and a team you can hire. Built by the Titan family under SynOct LLC.</p>
+
+<p align="center">
+  <a href="https://titanatlas.world/"><img src="cards/product-atlas.svg" width="32%" alt="TITAN.ATLAS"></a>
+  <a href="https://projecttaos.ai/"><img src="cards/product-taos.svg" width="32%" alt="T.A.O.S."></a>
+  <a href="https://projecttaos.ai/"><img src="cards/product-wave.svg" width="32%" alt="WAVE"></a>
+</p>
+<p align="center">
+  <a href="https://titandigitalengineering.com/"><img src="cards/product-ocean.svg" width="32%" alt="TITAN.OCEAN"></a>
+  <a href="https://titandigitalengineering.com/"><img src="cards/product-thymn.svg" width="32%" alt="THYMN"></a>
+  <a href="https://maritimeobservatory.com/"><img src="cards/product-maritime.svg" width="32%" alt="MARITIME OBSERVATORY"></a>
+</p>
+<p align="center">
+  <a href="https://horizonforums.dev/"><img src="cards/product-horizon.svg" width="32%" alt="HORIZON FORUMS"></a>
+  <a href="https://titandash.live/"><img src="cards/product-dash.svg" width="32%" alt="TITANDASH"></a>
+  <a href="https://hosting.titanarray.net/"><img src="cards/product-hosting.svg" width="32%" alt="TITANARRAY HOSTING"></a>
+</p>
+<p align="center">
+  <a href="https://titancompute.world/"><img src="cards/product-compute.svg" width="32%" alt="TITANCOMPUTE"></a>
+  <a href="https://synoct.com/"><img src="cards/product-synoct.svg" width="32%" alt="SYNOCT"></a>
+  <a href="https://titandigitalengineering.com/"><img src="cards/product-tde.svg" width="32%" alt="TITAN DIGITAL ENGINEERING"></a>
+</p>
+<p align="center">
+  <a href="https://titandigital.design/"><img src="cards/product-tdd.svg" width="32%" alt="TITAN DIGITAL DESIGN"></a>
+  <a href="https://titansavant.com/"><img src="cards/product-savant.svg" width="32%" alt="TITANSAVANT"></a>
+  <a href="https://titanbright.org/"><img src="cards/product-bright.svg" width="32%" alt="TITAN.BRIGHT"></a>
+</p>
+
+<p align="center"><sub>Availability differs by product: some are live, some are in beta, some are still being built. Each card links to the product's own page, which says where it stands.</sub></p>
+
+<h2 align="center">LEASE · LICENSE · HOST · HIRE</h2>
+<table align="center">
+<tr><th align="left">You want to</th><th align="left">Start here</th></tr>
+<tr><td><b>Try a personal AI for free</b></td><td><a href="https://titanatlas.world/downloads/">TITAN.ATLAS free beta</a> for Mac, Windows and Ubuntu</td></tr>
+<tr><td><b>License an AI operating system</b></td><td><a href="https://projecttaos.ai/">T.A.O.S.</a>: the full system free, with TAOS PRIME leasing every module</td></tr>
+<tr><td><b>Host your site, shop or app</b></td><td><a href="https://hosting.titanarray.net/">TitanArray Hosting</a> with the <a href="https://titandash.live/">TitanDash</a> panel</td></tr>
+<tr><td><b>Run a community</b></td><td><a href="https://horizonforums.dev/">Horizon Forums</a>: host it yourself or on your own address</td></tr>
+<tr><td><b>Read the shipping and markets desk</b></td><td><a href="https://maritimeobservatory.com/">Maritime Observatory</a> and its new <a href="https://maritimeobservatory.com/news/?category=Finance">Finance section</a></td></tr>
+<tr><td><b>Have something built</b></td><td><a href="https://synoct.com/">SynOct</a>, <a href="https://titandigitalengineering.com/">Titan Digital Engineering</a> and <a href="https://titandigital.design/">Titan Digital Design</a></td></tr>
+</table>
+
 <h1 align="center">TITAN.ATLAS</h1>
 
 <p align="center"><b>Your world has a history. Atlas learns, she cares, and she remembers it.</b></p>
@@ -43,6 +85,9 @@ TITAN.ATLAS runs on Titan's own engineering for speed, continuity, memory, prote
 <p align="center"><b>— Team T.I.T.A.N.S</b></p>
 
 <p align="center"><a href="https://titanatlas.world/"><b>Meet TITAN.ATLAS → titanatlas.world</b></a></p>
+
+<details>
+<summary><b>Engineering notes and release history</b></summary>
 
 ### Engineering pulse · 18 December 2026 · Maritime Observatory Finance
 
@@ -158,27 +203,8 @@ TITAN.ATLAS runs on Titan's own engineering for speed, continuity, memory, prote
 <sub><a href="CHANGELOG-website-20261020.md">Website revision status</a> · Atlas Free 0.1.6 for Windows 10/11 (sha256 `e6ce05e5…`) and macOS 13+ (sha256 `fe041d09…`), and Atlas Free 0.1.6 for Ubuntu 24.04+ (sha256 `fbfadf41…`), are published at https://titanatlas.world/downloads/ (independent acceptance matrix remains open).</sub>
 
 <p align="center">
-  <a href="https://titansavant.com"><img src="flagship-savant.svg" width="49%" alt="TitanSavantLLM"></a>
-  <img src="flagship-intelligence.svg" width="49%" alt="Titan Intelligence">
-</p>
-<p align="center">
-  <a href="https://titanbright.org"><img src="flagship-bright.svg" width="100%" alt="TITAN.BRIGHT - helping children in need build independent futures in a world of intelligence."></a>
-</p>
-<p align="center">
-  <a href="https://titanmission.world"><img src="card-mission.svg" width="32%" alt="TitanMission"></a>
-  <a href="https://maritimeobservatory.com"><img src="card-maritime.svg" width="32%" alt="Maritime Observatory"></a>
-  <img src="card-hosting.svg" width="32%" alt="Web Hosting">
-</p>
-<p align="center">
-  <a href="https://titandash.live"><img src="card-dash.svg" width="32%" alt="TitanDash"></a>
-  <img src="card-flow.svg" width="32%" alt="TitanFlow">
-  <img src="card-octa.svg" width="32%" alt="TitanOcta">
-</p>
-<p align="center">
-  <img src="card-array.svg" width="49%" alt="TitanArray">
-  <a href="https://wearetitans.dev"><img src="card-family.svg" width="49%" alt="WeAreTitans"></a>
-</p>
-<p align="center"><sub>Explore the Titan family. Availability and source releases are announced by each project.</sub></p>
+
+</details>
 
 <p align="center">
   <img src="showcase-footer.svg" width="100%" alt="Titans. Building binary worlds. Hosted by hosting.titanarray.net.">
