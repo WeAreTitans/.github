@@ -36,32 +36,21 @@ TITAN.ATLAS is in public beta and under active development. Where every promise 
 
 TITAN.ATLAS runs on Titan's own engineering for speed, continuity, memory, protection and model choice. You meet one companion, and everything underneath works behind her, so you never have to manage it. One rule runs through all of it: **if it wasn't in the chat, it doesn't happen.** What each part does for you, and where it stands today, is on the **[Tech page](https://titanatlas.world/tech/)**.
 
-## Showcase
-
-Screens captured from the running app: the first time Atlas wakes up in the Twilight edition, and two of its windows.
-
-<p align="center">
-  <a href="https://titanatlas.world/showcase/"><img src="showcase/installer-3-waking.png" width="100%" alt="Atlas waking up for the first time, with the setup steps on the left and system health on the right"></a>
-</p>
-<p align="center">
-  <a href="https://titanatlas.world/showcase/"><img src="showcase/atlas-realm-pane-sample.png" width="49%" alt="The Realm pane in the app, sample data"></a>
-  <a href="https://titanatlas.world/showcase/"><img src="showcase/calendar-home-your-day-sample.png" width="49%" alt="Home with Your day, sample data"></a>
-</p>
-<p align="center"><sub>Captured from a development build. Realm and Home show sample data. <a href="https://titanatlas.world/showcase/"><strong>The full Showcase →</strong></a></sub></p>
-
 <p align="center"><strong>NOW IN BETA</strong> &nbsp; <img src="windows.svg" width="26" alt="Windows logo" valign="middle"> Windows &nbsp;&nbsp;·&nbsp;&nbsp; <img src="apple.svg" width="26" alt="Apple logo" valign="middle"> Mac</p>
-<p align="center">
-  <a href="https://titanatlas.world/platform/"><img src="assets/atlas-windows/ATLAS_STABLE_WINDOWS_FINAL-720.webp" width="31%" alt="Atlas for Windows — luminous azure helix (in qualification)"></a>
-  <a href="https://titanatlas.world/platform/"><img src="assets/atlas-windows/EVA_DARK_MATTER_WINDOWS_FINAL-720.webp" width="31%" alt="Eva Dark.Matter for Windows — iridescent obsidian spiral (in qualification)"></a>
-  <a href="https://titanatlas.world/platform/"><img src="assets/atlas-windows/CLEO_EVENT_HORIZON_WINDOWS_FINAL-720.webp" width="31%" alt="Cleo Event.Horizon for Windows — celestial torus of light (in qualification)"></a>
-</p>
-<p align="center"><sub>Owner-selected Windows soul artwork (20 Oct 2026) for the Atlas, Eva and Cleo editions, which are still in qualification. Atlas Free and Lite are in beta on Windows now.</sub></p>
 
 <p align="center"><b>Your world. Your rules. Yours, for life.</b></p>
 
 <p align="center"><b>— Team T.I.T.A.N.S</b></p>
 
 <p align="center"><a href="https://titanatlas.world/"><b>Meet TITAN.ATLAS → titanatlas.world</b></a></p>
+
+### Engineering pulse · 18 December 2026 · Maritime Observatory Finance
+
+- **Maritime Observatory now has a Finance section.** Plain-language, source-linked briefs on the United States, India, Türkiye, Pakistan, Bangladesh, China, Japan and international markets. Each brief is written independently, states what it does not establish, and links to the original publisher.
+- **The News desk was refreshed on 18 December** with thirty new briefs across shipping, energy and ports.
+- **Older Atlas screenshots and artwork are retired.** They showed an earlier build of Atlas, which has changed a great deal since. New ones will follow.
+
+[Open the Finance section](https://maritimeobservatory.com/news/?category=Finance)
 
 ### Engineering pulse · 28 November 2026 · Restart and recovery
 
