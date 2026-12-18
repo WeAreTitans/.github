@@ -51,7 +51,8 @@
 
 - **For you:** one companion for your mail, your day, your work and your family, running by your rules.
 - **Like your comfiest pair of jeans,** Atlas only gets better over time as she gets to know you back.
-- **Free beta today** on Windows, Mac and Ubuntu. Editions **Dawn** and **Dream**: Free, Lite and Stable, compared on the [Atlas plans page](https://titanatlas.world/compare-atlas/). **Twilight** opens soon.
+- **Free beta today:** Windows and Mac 0.1.6, Ubuntu 049.1. [See what she can do](https://titanatlas.world/abilities/).
+- Editions **Dawn** and **Dream**: Free, Lite and Stable, compared on the [Atlas plans page](https://titanatlas.world/compare-atlas/). **Twilight** opens soon.
 
 <details>
 <summary><b>Her seven promises</b></summary>
@@ -141,10 +142,13 @@ TITAN.ATLAS is in public beta and under active development. Where every promise 
 <tr><td><b>Try a personal AI for free</b></td><td><a href="https://titanatlas.world/downloads/">TITAN.ATLAS free beta</a> for Mac, Windows and Ubuntu</td></tr>
 <tr><td><b>License an AI operating system</b></td><td><a href="https://projecttaos.ai/">T.A.O.S.</a>: the full system free, with TAOS PRIME leasing every module</td></tr>
 <tr><td><b>Host your site, shop or app</b></td><td><a href="https://hosting.titanarray.net/">TitanArray Hosting</a> with the <a href="https://titandash.live/">TitanDash</a> panel</td></tr>
-<tr><td><b>Run a community</b></td><td><a href="https://horizonforums.dev/">Horizon Forums</a>: host it yourself or on your own address</td></tr>
+<tr><td><b>Run a community</b></td><td><a href="https://horizonforums.dev/">Horizon Forums</a>: host it yourself or on your own address. <a href="https://demo.horizonforums.dev/">Try the demo</a></td></tr>
 <tr><td><b>Read the shipping and markets desk</b></td><td><a href="https://maritimeobservatory.com/">Maritime Observatory</a> and its new <a href="https://maritimeobservatory.com/news/?category=Finance">Finance section</a></td></tr>
 <tr><td><b>Have something built</b></td><td><a href="https://synoct.com/">SynOct</a>, <a href="https://titandigitalengineering.com/">Titan Digital Engineering</a> and <a href="https://titandigital.design/">Titan Digital Design</a></td></tr>
 </table>
+
+**Want to lease or license a Titan technology?** Tell <a href="https://titandigitalengineering.com/">Titan Digital Engineering</a> what you want to build, where it needs to run and how you will measure success. Ask for a scoped demonstration and written terms.
+
 
 
 <a id="the-titan-universe"></a>
@@ -159,7 +163,7 @@ TITAN.ATLAS is in public beta and under active development. Where every promise 
   <a href="https://www.mercuryserver.com"><img src="titan/card-mercury.svg" width="49%" alt="MercuryServer"></a>
 </p>
 
-<p align="center"><a href="https://titandigitalawareness.com"><b>Titan Digital Awareness</b></a> &nbsp;·&nbsp; <a href="https://wearetitans.dev"><b>WeAreTitans</b></a> &nbsp;·&nbsp; <a href="https://titanatlas.live"><b>Atlas Live</b></a> &nbsp;·&nbsp; <a href="https://synoct.com"><b>SynOct LLC</b></a></p>
+<p align="center"><a href="https://titandigitalawareness.com"><b>Titan Digital Awareness</b></a> &nbsp;·&nbsp; <a href="https://titanocta.com"><b>TitanOcta</b></a> &nbsp;·&nbsp; <a href="https://wearetitans.dev"><b>WeAreTitans</b></a> &nbsp;·&nbsp; <a href="https://titanatlas.live"><b>Atlas Live</b></a> &nbsp;·&nbsp; <a href="https://synoct.com"><b>SynOct LLC</b></a></p>
 
 ---
 
