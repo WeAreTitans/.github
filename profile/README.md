@@ -38,6 +38,10 @@
   <a href="https://titansavant.com/"><img src="cards/product-savant.svg" width="32%" alt="TITANSAVANT"></a>
   <a href="https://titanbright.org/"><img src="cards/product-bright.svg" width="32%" alt="TITAN.BRIGHT"></a>
 </p>
+<p align="center">
+  <a href="https://titanmission.world/"><img width="32%" src="cards/product-mission.svg" alt="TITAN.MISSION in development. Follow approved work through to the result."></a>
+  <a href="https://titanatlas.world/#myhuman"><img width="32%" src="cards/product-myhuman.svg" alt="TITAN.MYHUMAN in development. Chat locally with Atlas and decide when work goes online."></a>
+</p>
 
 <p align="center"><sub>Availability differs by product: some are live, some are in beta, some are still being built. Each card links to the product's own page, which says where it stands.</sub></p>
 
