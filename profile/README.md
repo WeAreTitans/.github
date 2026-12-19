@@ -23,6 +23,11 @@
   <a href="https://titanthymn.org/"><img src="cards/product-thymn.svg" width="32%" alt="THYMN"></a>
   <a href="https://maritimeobservatory.com/"><img src="cards/product-maritime.svg" width="32%" alt="MARITIME OBSERVATORY"></a>
 </p>
+<p align="center"><strong>Atlas Free &amp; Atlas Lite — launch preparation</strong></p>
+<p align="center">Windows · Ubuntu · macOS</p>
+<p align="center">Free brings Home and Life with one connected mailbox.<br>Lite adds full Work and a second connected mailbox.<br>Titan Transmit mail is in launch scope for both editions; Free’s Work context is limited to Transmit mail.</p>
+<p align="center"><sub>Each edition and platform remains under review. Download, registration and purchase links will be added after release approval.</sub></p>
+<p align="center"><a href="https://titanatlas.world">Explore Atlas</a></p>
 <p align="center">
   <a href="https://horizonforums.dev/"><img src="cards/product-horizon.svg" width="32%" alt="HORIZON FORUMS"></a>
   <a href="https://titandash.live/"><img src="cards/product-dash.svg" width="32%" alt="TITANDASH"></a>
