@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 164">
+ <rect x="1" y="1" width="418" height="162" rx="16" fill="#090909" stroke="#503022"/>
+ <path d="M22 1 H398" stroke="#ff792d" stroke-width="3"/>
+ <g font-family="Arial,sans-serif" fill="#faf2dd">
+ <text x="24" y="35" font-size="12" letter-spacing="2" fill="#ff792d">TITAN.MYHUMAN  /  IN DEVELOPMENT</text>
+ <text x="24" y="87" font-size="23" font-weight="bold">Atlas learns your routine.</text>
+ <text x="24" y="123" font-size="16" fill="#dbbeaa">Chat locally. Choose when work goes online.</text></g></svg>
