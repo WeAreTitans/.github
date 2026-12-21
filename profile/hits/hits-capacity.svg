@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" role="img" aria-label="Store capacity: R3 vs R3.1" style="background:#1a1a19;font-family:Inter,Segoe UI,Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" role="img" aria-label="Store capacity: R3 vs R3.1" style="background:#1a1a19;font-family:'Exo 2','Segoe UI','Helvetica Neue',Arial,sans-serif">
 <text x="90" y="36" fill="#f0efec" font-size="24" font-weight="700">Through the capacity wall</text>
 <text x="90" y="58" fill="#c3c2b7" font-size="15">Largest store verified end-to-end after restart (records)</text>
 <line x1="230.0" y1="74" x2="230.0" y2="230" stroke="#2c2c2a" stroke-width="1"/>
