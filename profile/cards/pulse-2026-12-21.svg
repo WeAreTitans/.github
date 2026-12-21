@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="t d">
+  <title id="t">Engineering pulse, 21 December 2026: intelligence, without the LLM at its centre</title>
+  <desc id="d">We've got the fundamentals to take the LLM out of your daily interactions wherever Savant knows the answer, and there it answers exactly: 352,246 of 352,246 in sealed tests. We engineer towards 100%.</desc>
+  <rect width="1200" height="330" rx="14" fill="#0b0b0c"/>
+  <rect x="0" y="0" width="1200" height="6" rx="3" fill="#FF7A1A"/>
+  <rect x="0.5" y="0.5" width="1199" height="329" rx="14" fill="none" stroke="#2a2622"/>
+  <text x="56" y="62" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="3.5" fill="#FF7A1A">ENGINEERING PULSE · 21 DEC 2026 · TODAY'S UPDATE</text>
+  <text x="56" y="118" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#f3ead8">Intelligence, <tspan fill="#FF7A1A">without the LLM at its centre.</tspan></text>
+  <text font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#d9cfbd">
+    <tspan x="56" y="172">We've got the fundamentals to take the LLM out of your daily interactions wherever</tspan>
+    <tspan x="56" y="204">Savant knows the answer, and there it answers exactly: <tspan fill="#FF7A1A" font-weight="700">352,246 of 352,246</tspan> in sealed tests.</tspan>
+    <tspan x="56" y="236">When it doesn't know, it says so. We engineer towards <tspan fill="#FF7A1A" font-weight="700">100%</tspan>, minus the LLM.</tspan>
+  </text>
+  <text x="56" y="290" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FF7A1A">Peek inside at titansavant.com →</text>
+</svg>
