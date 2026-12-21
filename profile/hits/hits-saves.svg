@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="100%" role="img" aria-label="Durable save time by store size" style="background:#1a1a19;font-family:Inter,Segoe UI,Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="100%" role="img" aria-label="Durable save time by store size" style="background:#1a1a19;font-family:'Exo 2','Segoe UI','Helvetica Neue',Arial,sans-serif">
 <text x="90" y="36" fill="#f0efec" font-size="24" font-weight="700">Saves through the server stay flat as memory grows</text>
 <text x="90" y="58" fill="#c3c2b7" font-size="15">Median durable save time (ms). Lower is better. Fresh process = start, verify the whole store, save, exit.</text>
 <line x1="90" y1="480.0" x2="970" y2="480.0" stroke="#2c2c2a" stroke-width="1"/>
