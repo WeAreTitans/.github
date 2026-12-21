@@ -6,7 +6,7 @@
 
 <p align="center">Titan is a family of products engineered by <a href="https://synoct.com"><b>SynOct LLC</b></a>. Lease only what you need. Your world stays yours.</p>
 
-<p align="center"><a href="https://titansavant.com/development/tsllm/"><img src="cards/pulse-2026-12-21.svg" width="100%" alt="Engineering pulse, 21 Dec 2026. Intelligence, without the LLM at its centre. We've got the fundamentals to take the LLM out of your daily interactions wherever Savant knows the answer, and there it answers exactly: 352,246 of 352,246 in sealed tests. When it doesn't know, it says so. We engineer towards 100%, minus the LLM."></a></p>
+<p align="center"><a href="https://titansavant.com/development/tsllm/"><img src="cards/pulse-2026-12-21.svg" width="100%" alt="Engineering pulse, 21 Dec 2026. Intelligence, without the LLM at its centre. We've got the fundamentals to take the LLM out of your daily interactions wherever Savant knows the answer. In one sealed run: 193,311 answers and 158,935 honest &quot;not in record&quot; replies, 352,246 of 352,246 correct. When it doesn't know, it says so. We engineer towards 100%, minus the LLM."></a></p>
 
 <p align="center">
   <a href="#titanatlas"><b>ATLAS</b></a> &nbsp;·&nbsp; <a href="#taos"><b>T<span>A</span>OS</b></a> &nbsp;·&nbsp; <a href="#titanthymn"><b>THYMN</b></a> &nbsp;·&nbsp; <a href="#titansavant"><b>SAVANT</b></a> &nbsp;·&nbsp; <a href="#titanwave"><b>WAVE</b></a> &nbsp;·&nbsp; <a href="#titanocean"><b>OCEAN</b></a> &nbsp;·&nbsp; <a href="#lease-what-you-need"><b>LEASE</b></a> &nbsp;·&nbsp; <a href="#the-titan-universe"><b>UNIVERSE</b></a>
