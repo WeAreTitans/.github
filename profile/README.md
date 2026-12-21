@@ -179,7 +179,7 @@ TITAN.ATLAS is in public beta and under active development. Where every promise 
 #### Engineering pulse · 20 December 2026 · Savant, without the LLM at its centre
 
 - **Savant's reasoning core answers without a language model.** Questions about what Savant knows (what changed, what carried over, what is missing) are answered exactly, with no model in the loop, and Savant holds instead of guessing when the evidence isn't there. Engineers who didn't build it checked every answer against their own sealed references.
-- **Encrypted local memory, built and tested.** Savant's memory can be encrypted on your own computer, and a tampered record stops it from starting. Its independent check is pending.
+- **Encrypted local memory, independently checked.** Savant's memory can be encrypted on your own computer, and a record that is edited, reordered or removed from within stops it from starting. Two engineers who didn't build it have checked it.
 - **What is not claimed yet.** Learning unfamiliar kinds of problems without a large language model is still in development, and near-frontier intelligence without an LLM is our goal, not a result. No figure is published until it is independently qualified.
 
 [Read about TSLLM](https://titansavant.com/development/tsllm/)
