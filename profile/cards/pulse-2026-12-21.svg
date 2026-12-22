@@ -1,16 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="t d">
   <title id="t">Engineering pulse, 21 December 2026: intelligence, without the LLM at its centre</title>
   <desc id="d">We've got the fundamentals to take the LLM out of your daily interactions wherever Savant knows the answer. In one sealed run: 193,311 answers and 158,935 honest &quot;not in record&quot; replies, 352,246 of 352,246 correct. When it doesn't know, it says so. We engineer towards 100%, minus the LLM.</desc>
-  <rect width="1200" height="330" rx="14" fill="#0b0b0c"/>
-  <rect x="0" y="0" width="1200" height="6" rx="3" fill="#FF7A1A"/>
-  <rect x="0.5" y="0.5" width="1199" height="329" rx="14" fill="none" stroke="#2a2622"/>
-  <text x="56" y="62" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="3.5" fill="#FF7A1A">ENGINEERING PULSE · 21 DEC 2026 · TODAY'S UPDATE</text>
-  <text x="56" y="118" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#f3ead8">Intelligence, <tspan fill="#FF7A1A">without the LLM at its centre.</tspan></text>
-  <text font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#d9cfbd">
-    <tspan x="56" y="166">We've got the fundamentals to take the LLM out of your daily interactions wherever</tspan>
-    <tspan x="56" y="196">Savant knows the answer. In one sealed run: <tspan fill="#FF7A1A" font-weight="700">193,311</tspan> answers and <tspan fill="#FF7A1A" font-weight="700">158,935</tspan> honest</tspan>
-    <tspan x="56" y="226">"not in record" replies, <tspan fill="#FF7A1A" font-weight="700">352,246 of 352,246</tspan> correct. When it doesn't know, it says so.</tspan>
-    <tspan x="56" y="256">We engineer towards <tspan fill="#FF7A1A" font-weight="700">100%</tspan>, minus the LLM.</tspan>
+  <defs><clipPath id="c"><rect width="1200" height="350" rx="14"/></clipPath></defs>
+  <g clip-path="url(#c)"><rect width="1200" height="350" fill="#0b0b0c"/><rect width="1200" height="6" fill="#FF7A1A"/></g>
+  <rect x="0.5" y="0.5" width="1199" height="349" rx="14" fill="none" stroke="#2a2622"/>
+  <text x="601.75" y="60" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="3.5" fill="#FF7A1A">ENGINEERING PULSE · 21 DEC 2026 · TODAY'S UPDATE</text>
+  <text x="600" y="116" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="700" fill="#f3ead8">Intelligence, <tspan fill="#FF7A1A">without the LLM at its centre.</tspan></text>
+  <text font-family="Arial, Helvetica, sans-serif" font-size="28.0" fill="#d9cfbd">
+    <tspan letter-spacing="0.70"><tspan x="120.0" y="168">We've</tspan> <tspan x="209.4" y="168">got</tspan> <tspan x="259.4" y="168">the</tspan> <tspan x="309.5" y="168">fundamentals</tspan> <tspan x="495.0" y="168">to</tspan> <tspan x="528.7" y="168">take</tspan> <tspan x="593.4" y="168">the</tspan> <tspan x="643.4" y="168">LLM</tspan> <tspan x="709.0" y="168">out</tspan> <tspan x="759.0" y="168">of</tspan> <tspan x="792.8" y="168">your</tspan> <tspan x="859.0" y="168">daily</tspan> <tspan x="929.1" y="168">interactions</tspan></tspan>
+    <tspan letter-spacing="0.00"><tspan x="120.0" y="202">wherever</tspan> <tspan x="243.2" y="202">Savant</tspan> <tspan x="338.4" y="202">knows</tspan> <tspan x="425.8" y="202">the</tspan> <tspan x="472.7" y="202">answer.</tspan> <tspan x="578.8" y="202">In</tspan> <tspan x="610.2" y="202">one</tspan> <tspan x="664.9" y="202">sealed</tspan> <tspan x="755.5" y="202">run:</tspan> <tspan x="811.8" y="202" fill="#FF7A1A" font-weight="700">193,311</tspan> <tspan x="921.0" y="202">answers</tspan> <tspan x="1033.3" y="202">and</tspan></tspan>
+    <tspan letter-spacing="0.70"><tspan x="120.0" y="236" fill="#FF7A1A" font-weight="700">158,935</tspan> <tspan x="234.8" y="236">honest</tspan> <tspan x="331.7" y="236">"not</tspan> <tspan x="392.0" y="236">in</tspan> <tspan x="423.8" y="236">record"</tspan> <tspan x="526.7" y="236">replies,</tspan> <tspan x="631.2" y="236" fill="#FF7A1A" font-weight="700">352,246</tspan> <tspan x="745.9" y="236" fill="#FF7A1A" font-weight="700">of</tspan> <tspan x="782.4" y="236" fill="#FF7A1A" font-weight="700">352,246</tspan> <tspan x="897.2" y="236">correct.</tspan> <tspan x="1004.8" y="236">When</tspan></tspan>
+    <tspan letter-spacing="0.70"><tspan x="120.0" y="270">it</tspan> <tspan x="146.3" y="270">doesn't</tspan> <tspan x="251.6" y="270">know,</tspan> <tspan x="339.1" y="270">it</tspan> <tspan x="365.4" y="270">says</tspan> <tspan x="436.7" y="270">so.</tspan> <tspan x="487.1" y="270">We</tspan> <tspan x="541.4" y="270">engineer</tspan> <tspan x="666.9" y="270">towards</tspan> <tspan x="780.8" y="270" fill="#FF7A1A" font-weight="700">100%</tspan><tspan>,</tspan> <tspan x="874.6" y="270">minus</tspan> <tspan x="963.7" y="270">the</tspan> <tspan x="1015.7" y="270">LLM.</tspan></tspan>
   </text>
-  <text x="56" y="300" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FF7A1A">Peek inside at titansavant.com →</text>
+  <text x="600" y="318" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FF7A1A">Peek inside at titansavant.com →</text>
 </svg>
