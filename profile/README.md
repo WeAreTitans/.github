@@ -57,7 +57,7 @@
 
 - **For you:** one companion for your mail, your day, your work and your family, running by your rules.
 - **Like your comfiest pair of jeans,** Atlas only gets better over time as she gets to know you back.
-- **Free beta today:** Windows and Mac 0.1.6, Ubuntu 049.1. [See what she can do](https://titanatlas.world/abilities/).
+- **Free beta today:** Windows, Mac and Ubuntu 0.1.6. [See what she can do](https://titanatlas.world/abilities/).
 - Editions **Dawn** and **Dream**: Free, Lite and Stable, compared on the [Atlas plans page](https://titanatlas.world/compare-atlas/). **Twilight** opens soon.
 
 <details>
@@ -182,7 +182,7 @@ TITAN.ATLAS is in public beta and under active development. Where every promise 
 
 - **Every page checked.** We opened all 122 pages of titanatlas.world and titanatlas.live at desktop and phone size and tested the links on them.
 - **Fixed today:** two home page buttons that led nowhere, four broken links, and pages that still described an older Ubuntu build.
-- **Atlas Free on GitHub is up to date.** Ubuntu users now get the current build, 049.1, with its checksums and install steps.
+- **Atlas Free on GitHub is up to date.** Ubuntu users now get Free 0.1.6, the same version as Windows and Mac, with its checksum and one install command.
 
 These are website and documentation fixes, not a new Atlas release. [Visit Atlas](https://titanatlas.world/) · [Atlas Free on GitHub](https://github.com/WeAreTitans/atlas-free)
 
