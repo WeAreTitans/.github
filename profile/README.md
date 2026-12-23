@@ -178,6 +178,14 @@ TITAN.ATLAS is in public beta and under active development. Where every promise 
 <details>
 <summary><b>Engineering pulse archive</b> — dated notes from the build, with their limits stated</summary>
 
+#### Engineering pulse · 23 December 2026 · A full check-up for the Atlas website
+
+- **Every page checked.** We opened all 122 pages of titanatlas.world and titanatlas.live at desktop and phone size and tested the links on them.
+- **Fixed today:** two home page buttons that led nowhere, four broken links, and pages that still described an older Ubuntu build.
+- **Atlas Free on GitHub is up to date.** Ubuntu users now get the current build, 049.1, with its checksums and install steps.
+
+These are website and documentation fixes, not a new Atlas release. [Visit Atlas](https://titanatlas.world/) · [Atlas Free on GitHub](https://github.com/WeAreTitans/atlas-free)
+
 #### Engineering pulse · 20 December 2026 · Savant, without the LLM at its centre
 
 - **Savant's reasoning core answers without a language model.** Questions about what Savant knows (what changed, what carried over, what is missing) are answered exactly, with no model in the loop, and Savant holds instead of guessing when the evidence isn't there. Engineers who didn't build it checked every answer against their own sealed references.
